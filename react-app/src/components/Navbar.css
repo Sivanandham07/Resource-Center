@@ -1,0 +1,30 @@
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.navbar h2{
+    color:white;
+}
+
+.links{
+    display:flex;
+    gap:30px;
+}
+
+.links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.links a:hover{
+    color:#4f9cff;
+}

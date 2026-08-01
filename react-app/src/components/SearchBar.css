@@ -1,0 +1,33 @@
+.search{
+
+display:flex;
+
+justify-content:center;
+
+padding:30px;
+
+}
+
+.search input{
+
+width:500px;
+
+padding:15px;
+
+border-radius:40px;
+
+border:none;
+
+font-size:17px;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.search input:focus{
+
+box-shadow:0 0 20px #2563eb;
+
+}

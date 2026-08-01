@@ -1,0 +1,73 @@
+.card {
+
+    background: #283246;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    color: white;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+
+    transition: .3s;
+
+}
+
+.card:hover{
+
+    transform: translateY(-8px);
+
+}
+
+.card h2{
+
+    margin-bottom:15px;
+
+}
+
+.card span{
+
+    background:#2563eb;
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    display:inline-block;
+
+    margin-bottom:18px;
+
+}
+
+.card p{
+
+    margin:10px 0;
+
+}
+
+.card button{
+
+    margin-top:18px;
+
+    border:none;
+
+    background:#22c55e;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.card button:hover{
+
+    background:#16a34a;
+
+}
